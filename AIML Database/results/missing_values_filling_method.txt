@@ -1,0 +1,53 @@
+============================================================
+HOW MISSING VALUES WERE FILLED
+============================================================
+
+METHOD USED: Median Imputation
+------------------------------
+Missing values were filled using the median value of each column.
+
+Code used:
+    data_model.fillna(data_model.median(), inplace=True)
+
+Why Median?
+-----------
+- Median is robust to outliers (unlike mean)
+- Preserves the central tendency of the data
+- Works well for skewed distributions
+- Common practice in air quality data analysis
+
+MISSING VALUES COUNT (BEFORE FILLING):
+---------------------------------------
+pm25      87 missing values
+pm10     819 missing values
+no2       70 missing values
+so2       54 missing values
+co        29 missing values
+ozone    392 missing values
+
+Total: 1,451 missing values across 6 features
+
+MEDIAN VALUES USED FOR FILLING:
+--------------------------------
+pm25     28.710  (μg/m³)
+pm10     70.400  (μg/m³)
+no2      19.485  (μg/m³)
+so2       7.025  (μg/m³)
+co        0.810   (mg/m³)
+ozone    29.040  (μg/m³)
+
+PROCESS:
+--------
+1. Extract only the 6 pollutant features (pm25, pm10, no2, so2, co, ozone)
+2. Convert all values to numeric (non-numeric become NaN)
+3. Calculate median for each column
+4. Replace all NaN values with the corresponding column's median
+5. Verify no missing values remain
+
+RESULT:
+-------
+After filling: 0 missing values
+All 2,016 records now have complete data for all 6 features.
+
+============================================================
+

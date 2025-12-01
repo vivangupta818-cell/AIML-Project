@@ -1,0 +1,9 @@
+===== MODEL PERFORMANCE =====
+
+Linear Regression:
+  RMSE: 19.477
+  R² Score: 0.927
+
+Random Forest:
+  RMSE: 6.320
+  R² Score: 0.992

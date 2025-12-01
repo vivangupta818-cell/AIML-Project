@@ -1,0 +1,42 @@
+============================================================
+DATASET INFO
+============================================================
+
+<class 'pandas.core.frame.DataFrame'>
+RangeIndex: 2016 entries, 0 to 2015
+Data columns (total 29 columns):
+ #   Column       Non-Null Count  Dtype  
+---  ------       --------------  -----  
+ 0   from date    2016 non-null   object 
+ 1   AT           672 non-null    float64
+ 2   BP           1479 non-null   float64
+ 3   PM10         1197 non-null   float64
+ 4   PM2.5        1929 non-null   float64
+ 5   RH           1962 non-null   float64
+ 6   SR           1962 non-null   float64
+ 7   WD           1978 non-null   float64
+ 8   WS           1978 non-null   float64
+ 9   Benzene      1459 non-null   float64
+ 10  Toluene      1141 non-null   float64
+ 11  NH3          1329 non-null   float64
+ 12  NO           1933 non-null   float64
+ 13  NO2          1946 non-null   float64
+ 14  NOx          1947 non-null   float64
+ 15  Ozone        1624 non-null   float64
+ 16  SO2          1962 non-null   float64
+ 17  CO           1987 non-null   float64
+ 18  to date      2016 non-null   object 
+ 19  station      2016 non-null   object 
+ 20  City         2016 non-null   object 
+ 21  Xylene       636 non-null    float64
+ 22  MP-Xylene    309 non-null    float64
+ 23  Eth-Benzene  473 non-null    float64
+ 24  VWS          1650 non-null   float64
+ 25  Temp         647 non-null    float64
+ 26  RF           651 non-null    float64
+ 27  O Xylene     164 non-null    float64
+ 28  CH4          312 non-null    float64
+dtypes: float64(25), object(4)
+memory usage: 456.9+ KB
+
+============================================================

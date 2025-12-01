@@ -1,0 +1,12 @@
+============================================================
+DATASET HEAD (First 5 rows)
+============================================================
+
+             from date     AT      BP    PM10   PM2.5     RH     SR      WD    WS  Benzene  Toluene    NH3      NO    NO2     NOx  Ozone    SO2    CO              to date                    station                City  Xylene  MP-Xylene  Eth-Benzene  VWS  Temp  RF  O Xylene  CH4
+0  01-Jan-2020 - 00:00   9.21  997.07  491.04  385.33  77.19  66.25   61.15  0.69    10.02    59.06  50.34  110.49  48.83  116.07  15.94  18.36  3.01  02-Jan-2020 - 00:00  Ashok Vihar, Delhi - DPCC  Ashok Vihar, Delhi     NaN        NaN          NaN  NaN   NaN NaN       NaN  NaN
+1  02-Jan-2020 - 00:00  10.29  996.74  482.78  376.29  74.70  67.76   70.99  0.54     9.95    87.74  52.20  132.54  49.71  134.50  11.29  18.91  2.68  03-Jan-2020 - 00:00  Ashok Vihar, Delhi - DPCC  Ashok Vihar, Delhi     NaN        NaN          NaN  NaN   NaN NaN       NaN  NaN
+2  03-Jan-2020 - 00:00  10.98  994.46  341.08  235.42  73.37  69.81   91.13  0.44     8.22    93.62  47.63   94.89  41.40   99.37  11.31  15.24  2.17  04-Jan-2020 - 00:00  Ashok Vihar, Delhi - DPCC  Ashok Vihar, Delhi     NaN        NaN          NaN  NaN   NaN NaN       NaN  NaN
+3  04-Jan-2020 - 00:00  10.89  993.46  399.48  282.73  72.54  60.69  132.85  0.39     8.98    79.73  47.24   90.64  59.13  105.31  12.92  11.54  1.46  05-Jan-2020 - 00:00  Ashok Vihar, Delhi - DPCC  Ashok Vihar, Delhi     NaN        NaN          NaN  NaN   NaN NaN       NaN  NaN
+4  05-Jan-2020 - 00:00  10.86  993.89  288.48  195.35  66.91  61.10  163.12  0.63     6.00    30.90  41.78   16.49  45.10   37.43  15.27  11.69  0.66  06-Jan-2020 - 00:00  Ashok Vihar, Delhi - DPCC  Ashok Vihar, Delhi     NaN        NaN          NaN  NaN   NaN NaN       NaN  NaN
+
+============================================================
